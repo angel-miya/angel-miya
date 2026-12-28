@@ -15,8 +15,7 @@ Welcome to my digital workspace! I specialize in bridging the gap between physic
     </td>
     <td width="80%">
       <b>📍 Location:</b> San Diego, CA ☀️ <br>
-      <b>🎓 Education:</b> CSUSB B.S. Information Systems & Tech conc. Cyber Security '30 <br>
-      <b>🏆 Awards:</b> (highschool) Principal's Honor Roll, Golden State Seal Merit, Seal of Biliteracy <br>
+      <b>🎓 Education:</b> B.S. Information Systems & Tech conc. Cyber Security '30 <br>
       <b>☁️ Vibe:</b> love tech, lights/sound, games, oh and tech again <br>
       <b>🩵 Be my friend! (⁀ᗢ⁀):</b> <br>
       <a href="https://instagram.com/YOUR_HANDLE_HERE"><img src="https://img.shields.io/badge/-Instagram-ffb6c1?style=flat-square&logo=instagram&logoColor=white" alt="Insta"></a>
@@ -49,16 +48,15 @@ Welcome to my digital workspace! I specialize in bridging the gap between physic
 
 ### 🏆 Academic Awards & Certifications (cont.)🏆
 * 🎓 **CSUSB Incoming Class of 2030** - B.S. Information Systems & Technology (Cyber Security)
-* 🌟 **Principal's Honor Roll** 
 * 📜 **California Golden State Seal Merit Diploma**
 * 🌎 **State Seal of Biliteracy**
-* 🌱 **Familiar with Google Workspace & MS365 tools**
+* 🌱 **Familiar with Google Workspace, MS365 tools (Azure AD & MS Intune), Apple Software**
 
 ### 🎮 Currently Rotating 🎮
 | <img src="https://img.shields.io/badge/Clone_Hero-000000?style=flat-square&logo=youtubegaming&logoColor=white"> | <img src="https://img.shields.io/badge/The_Sims_4-00A9E0?style=flat-square&logo=ea&logoColor=white"> | <img src="https://img.shields.io/badge/Roblox_Studio-000000?style=flat-square&logo=roblox&logoColor=white"> |
 | :---: | :---: | :---: |
 
-<!-- Replace YOUR_AVATAR_LINK with a link to your floating avatar image! -->
-<div align="right">
+<!-- <!-- Replace YOUR_AVATAR_LINK with a link to your floating avatar image! -->
+<!-- <div align="right">
   <img src="YOUR_AVATAR_LINK" width="100">
-</div>
+</div> --> -->
