@@ -47,7 +47,6 @@ Welcome to my digital workspace! I specialize in bridging the gap between physic
 > Managed the school chapter, organizing initiatives and facilitating peer education in technical concepts and hardware troubleshooting.
 
 ### 🏆 Academic Awards & Certifications (cont.)🏆
-* 🎓 **CSUSB Incoming Class of 2030** - B.S. Information Systems & Technology (Cyber Security)
 * 📜 **California Golden State Seal Merit Diploma**
 * 🌎 **State Seal of Biliteracy**
 * 🌱 **Familiar with Google Workspace, MS365 tools (Azure AD & MS Intune), Apple Software**
