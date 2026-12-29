@@ -18,7 +18,7 @@ Welcome to my digital workspace! I specialize in bridging the gap between physic
       <b>🎓 Education:</b> B.S. Information Systems & Tech conc. Cyber Security '30 <br>
       <b>☁️ Vibe:</b> love tech, lights/sound, games, oh and tech again <br>
       <b>🩵 Be my friend! (⁀ᗢ⁀):</b> <br>
-      <a href="https://instagram.com/YOUR_HANDLE_HERE"><img src="https://img.shields.io/badge/-Instagram-ffb6c1?style=flat-square&logo=instagram&logoColor=white" alt="Insta"></a>
+      <a href="https://instagram.com/komiyakawaii"><img src="https://img.shields.io/badge/-Instagram-ffb6c1?style=flat-square&logo=instagram&logoColor=white" alt="Insta"></a>
       <a href="https://app.joinhandshake.com/stu/users/YOUR_ID_HERE"><img src="https://img.shields.io/badge/-Handshake-aec6cf?style=flat-square&logo=handshake&logoColor=white" alt="Handshake"></a>
     </td>
   </tr>
