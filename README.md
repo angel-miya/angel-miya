@@ -31,20 +31,13 @@ Welcome to my digital workspace! I specialize in bridging the gap between physic
 <img src="https://img.shields.io/badge/Python-ffb6c1?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Java-ffdfba?style=for-the-badge&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-ffffba?style=for-the-badge&logo=cisco&logoColor=black" />
-<img src="https://img.shields.io/badge/Windows_OS-baffc9?style=for-the-badge&logo=windows&logoColor=black" />
+<img src="https://img.shields.io/badge/Mac & Windows_OS-baffc9?style=for-the-badge&logo=windows&logoColor=black" />
 
 **Theatrical AV & Lighting** <br>
 <img src="https://img.shields.io/badge/grandMA2_&_MA3-aec6cf?style=for-the-badge&logo=ma-lighting&logoColor=white" />
 <img src="https://img.shields.io/badge/QLab_Audio_&_Video-e6e6fa?style=for-the-badge&logo=apple&logoColor=black" />
 <img src="https://img.shields.io/badge/DMX_Patching-Elation_|_Chauvet_|_ADJ-f4c2c2?style=for-the-badge" />
 
-### 📋 Professional Experience
-
-**Technical Director** | *Theatrical Productions (Spring 2026)*
-> Led technical operations for major stage productions, including *Alice in Wonderland*. Programmed complex lighting automation using **grandMA2**, managed intricate DMX addressing for multi-fixture rigs, and mapped AV show control cues via **QLab**.
-
-**Co-President** | *Computer Science Honor Society (CSHS)*
-> Managed the school chapter, organizing initiatives and facilitating peer education in technical concepts and hardware troubleshooting.
 
 ### 🏆 Academic Awards & Certifications (cont.)🏆
 * 📜 **California Golden State Seal Merit Diploma**
@@ -58,4 +51,4 @@ Welcome to my digital workspace! I specialize in bridging the gap between physic
 <!-- <!-- Replace YOUR_AVATAR_LINK with a link to your floating avatar image! -->
 <!-- <div align="right">
   <img src="YOUR_AVATAR_LINK" width="100">
-</div> --> -->
+</div>
