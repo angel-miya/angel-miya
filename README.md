@@ -11,7 +11,7 @@ Welcome to my digital workspace! I specialize in bridging the gap between physic
   <tr>
     <td width="50%">
       <!-- NOTE: Replace YOUR_GITHUB_USERNAME below to activate your cute stats card! -->
-      <img src="https://github-readme-stats.vercel.app/api?username=angel-miya&theme=buefy&hide_border=true&bg_color=FDF6E3&title_color=89CFF0&text_color=777777" alt="GitHub Stats">
+      <img src="https://github-stats-extended.vercel.app/api?username=angel-miya&theme=buefy&hide_border=true&bg_color=000000&title_color=89CFF0&text_color=FFFFFF" alt="GitHub Stats">
     </td>
     <td width="80%">
       <b>📍 Location:</b> San Diego, CA ☀️ <br>
